@@ -1,0 +1,16 @@
+{
+  "name": "sakeumi-restaurante",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "build": "cf build",
+    "deploy": "cf deploy",
+    "deploy:dry-run": "cf deploy --dry-run"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.1.1",
+    "cf": "^0.15.0",
+    "vite": "^8.4.4"
+  }
+}
