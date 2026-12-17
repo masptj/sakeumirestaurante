@@ -1,6 +1,0 @@
-node_modules/
-dist/
-.cloudflare/
-.cf/
-.wrangler/
-.DS_Store
